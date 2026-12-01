@@ -2,6 +2,6 @@
   "version": "linux-8f99fc2f3158",
   "platform": "linux",
   "manifest_url": "https://perhed-dvel.github.io/TestCICD/workers/linux/linux-8f99fc2f3158/manifest.html",
-  "build_date": "2026-11-26T13:42:28Z",
-  "git_sha": "10ada0ee74781c2e900048761eb0092b9546acde"
+  "build_date": "2026-12-01T22:16:39Z",
+  "git_sha": "73ad53758869a8a06c6be37cf6ff5ce8157a1ff9"
 }
