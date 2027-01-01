@@ -1,7 +1,7 @@
 {
-  "version": "win-17de246d0569",
+  "version": "win-e3c997e5d4dc",
   "platform": "windows",
-  "manifest_url": "https://perhed-dvel.github.io/TestCICD/workers/windows/win-17de246d0569/manifest.html",
-  "build_date": "2026-12-01T23:28:15Z",
+  "manifest_url": "https://perhed-dvel.github.io/TestCICD/workers/windows/win-e3c997e5d4dc/manifest.html",
+  "build_date": "2027-01-01T13:28:00Z",
   "git_sha": "73ad53758869a8a06c6be37cf6ff5ce8157a1ff9"
 }
